@@ -1,0 +1,106 @@
+import { createTamagui } from '@tamagui/core';
+import { config } from '@tamagui/config/v3';
+
+const tamaguiConfig = createTamagui({
+  ...config,
+  tokens: {
+    ...config.tokens,
+    color: {
+      ...config.tokens.color,
+      primary: '#007AFF',
+      primaryDark: '#0051D5',
+      secondary: '#5856D6',
+      secondaryDark: '#3634A3',
+      success: '#30D158',
+      successDark: '#25A64B',
+      warning: '#FF9500',
+      warningDark: '#CC7700',
+      danger: '#FF3B30',
+      dangerDark: '#CC2E26',
+      gray1: '#F2F2F7',
+      gray2: '#E5E5EA',
+      gray3: '#D1D1D6',
+      gray4: '#C7C7CC',
+      gray5: '#AEAEB2',
+      gray6: '#8E8E93',
+      background: '#FFFFFF',
+      backgroundDark: '#000000',
+      surface: '#FFFFFF',
+      surfaceDark: '#1C1C1E',
+    },
+    space: {
+      ...config.tokens.space,
+      xs: 4,
+      sm: 8,
+      md: 16,
+      lg: 24,
+      xl: 32,
+      xxl: 48,
+      xxxl: 64,
+    },
+    radius: {
+      ...config.tokens.radius,
+      xs: 4,
+      sm: 8,
+      md: 12,
+      lg: 16,
+      xl: 24,
+      round: 999,
+    },
+  },
+  themes: {
+    ...config.themes,
+    light: {
+      ...config.themes.light,
+      primary: '#007AFF',
+      primaryForeground: '#FFFFFF',
+      secondary: '#5856D6',
+      secondaryForeground: '#FFFFFF',
+      background: '#FFFFFF',
+      foreground: '#000000',
+      card: '#FFFFFF',
+      cardForeground: '#000000',
+      border: '#E5E5EA',
+      input: '#F2F2F7',
+      ring: '#007AFF',
+      success: '#30D158',
+      successForeground: '#FFFFFF',
+      warning: '#FF9500',
+      warningForeground: '#FFFFFF',
+      danger: '#FF3B30',
+      dangerForeground: '#FFFFFF',
+      muted: '#F2F2F7',
+      mutedForeground: '#8E8E93',
+    },
+    dark: {
+      ...config.themes.dark,
+      primary: '#007AFF',
+      primaryForeground: '#FFFFFF',
+      secondary: '#5856D6',
+      secondaryForeground: '#FFFFFF',
+      background: '#000000',
+      foreground: '#FFFFFF',
+      card: '#1C1C1E',
+      cardForeground: '#FFFFFF',
+      border: '#38383A',
+      input: '#1C1C1E',
+      ring: '#007AFF',
+      success: '#30D158',
+      successForeground: '#000000',
+      warning: '#FF9500',
+      warningForeground: '#000000',
+      danger: '#FF3B30',
+      dangerForeground: '#FFFFFF',
+      muted: '#1C1C1E',
+      mutedForeground: '#8E8E93',
+    },
+  },
+});
+
+export type AppConfig = typeof tamaguiConfig;
+
+declare module '@tamagui/core' {
+  interface TamaguiCustomConfig extends AppConfig {}
+}
+
+export default tamaguiConfig;
