@@ -1,0 +1,109 @@
+# Dependencies
+node_modules/
+.pnpm-store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+.expo-shared
+
+# Environment variables
+.env.local
+.env.staging
+.env.production
+.env
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Android
+/android/app/debug
+/android/app/release
+/android/app/build
+
+# iOS
+/ios/build
+*.xcworkspace
+*.xcuserdata
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# Dependency directories
+.npm
+.eslintcache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# ESLint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# EAS
+android-service-account.json
+distribution-cert.p12
+push-cert.p12
+
+# Temporary folders
+tmp/
+temp/
+
+# Finder (macOS)
+.DS_Store
+
+# Thumbnails (macOS)
+._*
